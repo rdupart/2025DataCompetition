@@ -1,0 +1,30 @@
+Pairwise distribution network
+Questions:
+What does this visualization look like for a large dataset? What does the histogram look like where will the midpoint land
+-ideally we want the diff charts to line up ontop of each other
+-set one, set two, and set one vs set two
+-for me, set one is zepp/lepp which ill be doing
+-bio python alignment module to write the script 
+-why do we care about diversity of this data and what does it tell us 
+-We have a lot of datasets each filled with sequences;
+-were asking what makes set one diff form sett to
+-we need a lab something that shows what is the sequence diversity in these sets; if i take hot and cold poly ones how diverse are they in seuqnece? Or are they tight; zepp/lepp are too tight;seuqences should have phylogenetic spread
+-set of steps:
+Set of sequences put it through a multi alignment algo
+Make a  pairwise distribution
+Calc its similarity to other sequences (first calc zepps simulairyt to lepp, later when we get other data we’ll calculate to other projects)
+Get set of percentage distances;quantitative sequences that show how close or far they are
+Display as histogram aligning soy bean zepp to another zepp
+
+FAST A file;sequences that ar epan text;use greater than symbol to organize below that is amino acid sequence 
+Pairwise alingment and the dat ayoul get out of it 
+Uniprot
+
+WHat information will we have:
+-abotu identity
+-aligmemtn score
+-does thai give us different shapes 
+PAM MATRIX
+-the more unique a amin acid is the higher its identity score is gonna be
+
+python sequence_diversity_analyzer.py -f LEPs_only.txt ZEPs_have_LEPs.txt ZEPs_no_LEPs.txt -n "LEPs Only" "ZEPs with LEPs" "ZEPs without LEPs"
